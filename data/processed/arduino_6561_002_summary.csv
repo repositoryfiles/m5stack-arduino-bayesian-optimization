@@ -1,0 +1,3 @@
+candidate,kp,kd,mean_cost,mean_rms,successes,trials,selected,bo_total_ms,bo_max_ms,prediction_ms
+check_measured,50.0000,2.0000,0.5228385,0.5228385,5,5,0,6766.656,509.892,530.859
+check_predicted,48.0000,1.7500,0.5219544,0.5219544,5,5,1,6766.656,509.892,530.859
